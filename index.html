@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f4efe4"><title>Trilha do Dragão</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="admin-ui.css">
+  <script src="websim-shim.js"></script>
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <main id="app">
+    <header class="topbar"><a class="brand" href="#" aria-label="Trilha do Dragão"><span class="brand-mark">↗</span> trilha<span>do dragão</span></a><div class="topbar-tools"><button id="admin-toggle" class="admin-toggle" type="button" hidden>🔐 ADM</button><button id="music-toggle" class="music-toggle" type="button" aria-pressed="true" aria-label="Desligar música">♫ Música ligada</button><div class="volume-control"><label for="music-volume">Vol.</label><input id="music-volume" type="range" min="0" max="100" step="1" value="85" aria-label="Volume da música de 0 a 100"><output id="music-volume-value" for="music-volume">85%</output></div><div class="top-note"><i></i> jogo ao vivo</div></div></header>
+    <section id="screen" class="screen"><div class="loading"><span class="spinner"></span> conectando à trilha…</div></section>
+    <section id="admin-panel" class="admin-overlay" hidden role="dialog" aria-modal="true" aria-label="Administração"><div class="admin-dialog admin-panel"><button id="admin-close" class="admin-close" type="button" aria-label="Fechar administração">×</button><div id="admin-content"></div></div></section>
+    <div id="toast" class="toast" role="status"></div>
+  </main>
+</body>
+</html>
