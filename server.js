@@ -6,7 +6,7 @@ const path = require("path");
 const { WebSocketServer } = require("ws");
 
 const PORT = process.env.PORT || 3000;
-const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD || "";
+const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD || "lukinha_";
 const DATA_FILE = process.env.DATA_FILE || path.join(__dirname, "data.json");
 const PUBLIC_FILES = new Set(["/index.html","/app.js","/style.css","/admin-ui.css","/websim-shim.js","/chinese-dragon.png"]);
 const MIME = {
